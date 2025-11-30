@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ROBLOX.com (GitHub Archive)</title>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="author" content="ROBLOX Corporation" />
+    <meta name="description" content="ROBLOX is powered by a growing community of over 300,000 creators who produce an infinite variety of highly immersive experiences." />
+    <meta name="keywords" content="free games, online games, building games, virtual worlds" />
+
+    <link rel="icon" href="https://via.placeholder.com/16x16?text=FAVICON" type="image/x-icon"/>
+    
+    <meta property="og:title" content="ROBLOX.com - Powering Imagination" />
+    <meta property="og:description" content="ROBLOX is powered by a growing community of over 300,000 creators who produce an infinite variety of highly immersive experiences." />
+    <meta property="og:image" content="https://via.placeholder.com/1200x630?text=SOCIAL+PREVIEW+IMAGE" />
+    <meta property="og:url" content="https://[YOUR_USERNAME].github.io/roblox-archive/" /> <meta property="og:type" content="website" />
+    
+    <style>
+        body {
+            font-family: 'Source Sans Pro', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #e3e3e3;
+        }
+        .navbar-landing {
+            background-color: #3b3b3b;
+            color: white;
+            padding: 10px 0;
+        }
+        .robloxLogo {
+            height: 30px;
+            margin-right: 20px;
+        }
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: auto;
+        }
+        .full-height-section {
+            padding: 50px 0;
+            text-align: center;
+        }
+        #RollerContainer {
+            background-color: #4a4a4a; /* Placeholder background color */
+            color: white;
+            padding: 100px 0;
+        }
+        #MainLogoImage {
+            max-width: 200px;
+            margin-bottom: 20px;
+        }
+        #LogoAndSlogan h1 {
+            font-weight: 300;
+            font-size: 40px;
+            margin-top: 0;
+        }
+        #SignUpFormContainer {
+            background-color: white;
+            color: black;
+            padding: 20px;
+            border-radius: 5px;
+            max-width: 400px;
+            margin: 0 auto;
+        }
+        .signup-header {
+            margin-top: 0;
+        }
+        .input-field, .rbx-select {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 3px;
+            box-sizing: border-box;
+        }
+        .rbx-select-group {
+            display: inline-block;
+            width: 31%;
+            margin-right: 2%;
+        }
+        .rbx-select-group:last-child {
+            margin-right: 0;
+        }
+        .signup-submit {
+            background-color: #00a2ff;
+            color: white;
+            border: none;
+            cursor: pointer;
+            font-size: 18px;
+            padding: 10px;
+            border-radius: 3px;
+        }
+    </style>
+</head>
+<body id="rbx-body">
+    <div class="navbar navbar-landing">
+        <div class="container">
+            <div class="row">
+                <div class="navbar-header">
+                    <div class="navbar-brand">
+                        <img alt="Roblox Logo" class="robloxLogo" src="https://via.placeholder.com/150x30?text=ROBLOX+LOGO" />
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container-fluid">
+        <section class="row full-height-section" id="RollerContainer">
+            <div class="inner-full-height-section" id="InnerRollerContainer">
+                <div id="MainCenterContainer" class="row">
+                    <div class="col-md-6">
+                        <div id="MainLogo" class="text-right">
+                            <div id="LogoAndSlogan" class="text-center">
+                                <img id="MainLogoImage" title="ROBLOX" class="center-block img-responsive" src="https://via.placeholder.com/200x50?text=ROBLOX+TITLE" />
+                                <h1>Powering Imagination<span> &trade; </span></h1>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6">
+                        <div id="SignUpFormContainer">
+                            <h3 class="text-center signup-header">
+                                Sign up and start having fun!
+                            </h3>
+
+                            <form action="#" method="post">
+                                <div class="form-group">
+                                    <input id="signup-username" name="username" class="input-field" type="text" placeholder="Username (length 3-20, _ is allowed)" required />
+                                </div>
+                                <div class="form-group">
+                                    <input id="signup-password" name="password" class="input-field" type="password" placeholder="Password (minimum length 8)" required>
+                                </div>
+                                <div class="form-group">
+                                    <input id="signup-password-confirm" name="passwordConfirm" class="input-field" type="password" placeholder="Confirm Password" required />
+                                </div>
+                                <div class="birthday-container">
+                                    <label class="birthday-label">Birthday</label>
+                                    <div class="form-group">
+                                        <div class="rbx-select-group month">
+                                            <select class="input-field rbx-select" id="MonthDropdown" name="birthdayMonth" required>
+                                                <option value="" disabled selected>Month</option>
+                                                <option value="Jan">January</option>
+                                                <option value="Feb">February</option>
+                                                <option value="Mar">March</option>
+                                                <option value="Apr">April</option>
+                                                <option value="May">May</option>
+                                                <option value="Jun">June</option>
+                                                <option value="Jul">July</option>
+                                                <option value="Aug">August</option>
+                                                <option value="Sep">September</option>
+                                                <option value="Oct">October</option>
+                                                <option value="Nov">November</option>
+                                                <option value="Dec">December</option>
+                                            </select>
+                                        </div>
+                                        <div class="rbx-select-group day">
+                                            <select class="input-field rbx-select" id="DayDropdown" name="birthdayDay" required>
+                                                <option value="" disabled selected>Day</option>
+                                                <option value="1">01</option>
+                                                <option value="31">31</option>
+                                            </select>
+                                        </div>
+                                        <div class="rbx-select-group year">
+                                            <input type="text" class="input-field" placeholder="Year" name="birthdayYear" required pattern="\d{4}" title="Enter a 4-digit year">
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="form-group">
+                                    <label class="gender-label">Gender</label><br>
+                                    <button type="button" class="btn btn-default">Male</button>
+                                    <button type="button" class="btn btn-default">Female</button>
+                                </div>
+                                <input type="submit" class="signup-submit" value="Sign Up" />
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="row full-height-section" id="WhatsRobloxContainer">
+            <h2>About ROBLOX</h2>
+            <p>ROBLOX is powered by a growing community of over 300,000 creators who produce an infinite variety of highly immersive experiences.</p>
+        </section>
+        <section class="row full-height-section" id="RobloxDeviceText">
+            <h2>Platforms</h2>
+            <p>Play ROBLOX on PC, Mac, iOS, Android, and more!</p>
+        </section>
+        
+    </div>
+</body>
+</html>
